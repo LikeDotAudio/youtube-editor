@@ -1,5 +1,7 @@
 # youtube-editor: a project's video editor and build
 
+Documentation: [Manual](Documentation/%F0%9F%A7%A9Manual%20and%20Artifacts/MANUAL.md) · [Contracts](Documentation/%F0%9F%A4%9DStandards%20and%20Protocols/CONTRACTS.md) · [Character](Documentation/%F0%9F%8F%9BPhilosophy/CHARACTER.md) · [Ideas](Documentation/%F0%9F%92%A1Notes%20and%20Ideas/DEVELOPMENT-IDEAS.md)
+
 The tools that make a narrated picture-documentary series: a **project** (a folder with a `style.json` and one folder per
 episode: its script, edit decision list and your edits) is cut from a **media library** (the picture archive the
 episodes show). They were written for the "Unmistakably Ward-Beck" series (project `YOU_TUBE`, library `2026/`); what is
